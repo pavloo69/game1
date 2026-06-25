@@ -92,5 +92,14 @@
   <ItemGroup>
     <None Include="Resources\изтеглен файл1.jpg" />
   </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Снимок экрана 2026-06-26 000709.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Снимок экрана 2026-06-26 010033.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Снимок экрана 2026-06-26 010226.png" />
+  </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>
